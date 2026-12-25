@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "TET-Biosphere v12.5.3"
+message: "Si utilizas este simulador o el conjunto de datos de 30 corridas CSV limpias, cita este software con los siguientes metadatos."
+type: software
+version: "12.5.3"
+date-released: "2026-12-24"
+license: "MIT"
+repository-code: "https://github.com/israelm271-gif/TET-BIOSPHERE-"
+url: "https://israelm271-gif.github.io/TET-BIOSPHERE-/"
+authors:
+  - family-names: "Molina Islas"
+    given-names: "Angel Israel"
+keywords:
+  - "artificial life"
+  - "computational simulation"
+  - "hydrodynamics"
+  - "adaptive activity"
+  - "reproducible dataset"
+  - "browser simulation"
+# TODO: Descomentar y completar cuando Zenodo asigne el DOI:
+# doi: "10.5281/zenodo.XXXXXXX"
