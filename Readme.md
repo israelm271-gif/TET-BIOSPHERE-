@@ -1,4 +1,7 @@
 # TET-Biosphere v12.5.3
+<a href="https://doi.org/10.5281/zenodo.25641025"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25641025.svg" alt="DOI"></a>
+
+**Demo en vivo:** https://israelm271-gif.github.io/TET-BIOSPHERE-/ | **DOI (todas las versiones):** `10.5281/zenodo.25641024`
 
 Microscopio virtual autónomo de vida artificial en un único archivo HTML, con física discreta conservativa, ondas hidrodinámicas tipo TET-PDE (`wave_gain` `1×–200×`), síntesis de audio procedural **TET-Acoustic**, exportación de telemetría CSV y auditoría estadística reproducible sobre **30 corridas limpias (`N = 9` semillas)**.
 
