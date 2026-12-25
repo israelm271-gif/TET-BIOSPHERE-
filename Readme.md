@@ -3,6 +3,8 @@
 
 **Demo en vivo:** https://israelm271-gif.github.io/TET-BIOSPHERE-/ | **DOI (todas las versiones):** `10.5281/zenodo.25641024`
 
+**Apoyar en itch.io:** https://tetmislas.itch.io/tet-biosphere
+
 Microscopio virtual autónomo de vida artificial en un único archivo HTML, con física discreta conservativa, ondas hidrodinámicas tipo TET-PDE (`wave_gain` `1×–200×`), síntesis de audio procedural **TET-Acoustic**, exportación de telemetría CSV y auditoría estadística reproducible sobre **30 corridas limpias (`N = 9` semillas)**.
 
 > **English Abstract / Overview**
